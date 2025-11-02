@@ -1,0 +1,10 @@
+{
+  "_class": "com.shopsphere.order.model.elasticsearch.OrderSummaryDocument",
+  "orderNumber": "FXSHOP12345",
+  "channel": "shop.digital.web",
+  "orderVersion": "v2",
+  "resourceType": "order_management/order_detail",
+  "status": "CREATED",
+  "currency": "USD",
+  "locale": "en_US"
+}

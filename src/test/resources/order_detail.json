@@ -1,0 +1,28 @@
+{
+  "status": "CREATED",
+  "locale": "en_US",
+  "division": "0",
+  "totalAmount": 78.88,
+  "currency": "USD",
+  "orderNumber": "FXSHOP12345",
+  "orderClassification": "STANDARD",
+  "orderVersion": "v2",
+  "orderType": "SALES_ORDER",
+  "billTo": {
+    "address": {
+      "address1": "XXX",
+      "city": "OregonCity",
+      "state": "OR",
+      "zipCode": "97556",
+      "country": "US"
+    },
+    "contactInformation": {
+      "email": "helloworld@gmail.com",
+      "dayPhoneNumber": "000000000"
+    },
+    "recipient": {
+      "lastName": "Hello",
+      "firstName": "World"
+    }
+  }
+}
